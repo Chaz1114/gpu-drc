@@ -1,0 +1,11 @@
+.DS_Store
+build/
+gpu_drc_test
+libgpudrc.a
+*.o
+*.bin
+*.lyrdb
+*.log
+*.time
+__pycache__/
+*.pyc
